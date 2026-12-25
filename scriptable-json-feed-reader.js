@@ -1,4 +1,4 @@
-const feedUrl = "https://www.jsonfeed.org/feed.json";
+const feedUrl = "https://soft-haze-aaca.self-b3f.workers.dev/";
 
 const formatRelative = (date, referenceDate) => {
   const formatter = new RelativeDateTimeFormatter(date, referenceDate);
@@ -54,13 +54,13 @@ const render = (feed, icon) => {
     if (firstItem.title) {
       const title = widget.addText(firstItem.title);
       title.textColor = Color.white();
-      title.font = Font.boldSystemFont(15);
+      title.font = Font.boldSystemFont(14);
     }
 
     if (firstItem.content_text) {
       const content = widget.addText(firstItem.content_text);
       content.textColor = Color.white();
-      content.font = Font.systemFont(15);
+      content.font = Font.systemFont(14);
     }
 
     if (firstItem.date_published) {
